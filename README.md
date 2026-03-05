@@ -1,16 +1,17 @@
-## Hi there 👋
+# Oi, eu sou a Sophia 🌸
 
-<!--
-**sophiarosaafesu/sophiarosaafesu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Estudante de Desenvolvimento Web na AFESU
+💻 Criando sites com HTML e CSS
 
-Here are some ideas to get you started:
+## 🌷 Sobre mim
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Sou estudante de Desenvolvimento Web na AFESU e estou desenvolvendo minhas habilidades na criação de sites.
+Aqui no GitHub compartilho alguns dos meus projetos e atividades relacionados aos meus estudos.
+
+## 💻 Tecnologias
+
+* HTML
+* CSS
+
+✨ Bem-vindo(a) ao meu perfil!
+
