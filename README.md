@@ -13,5 +13,5 @@ Aqui no GitHub compartilho alguns dos meus projetos e atividades relacionados ao
 * HTML
 * CSS
 
-✨ Bem-vindo(a) ao meu perfil!
+✨😃 Bem-vindo(a) ao meu perfil!
 
